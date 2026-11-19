@@ -9,5 +9,6 @@
   community.general.zypper:
     name:
       - stow
+      - jq
     state: present
   become: true

@@ -3,5 +3,6 @@
     name:
       - stow
       - bash-completion
+      - jq
     state: present
   become: true

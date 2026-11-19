@@ -2,5 +2,6 @@
   ansible.builtin.dnf:
     name:
       - stow
+      - jq
     state: present
   become: true
