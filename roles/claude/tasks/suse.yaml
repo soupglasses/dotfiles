@@ -1,6 +1,0 @@
-- name: Ensure claude dependencies are installed (Suse)
-  community.general.zypper:
-    name:
-      - jq
-    state: present
-  become: true

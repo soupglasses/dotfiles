@@ -10,7 +10,6 @@
     - { role: adw-gtk3, tags: ["adw-gtk3"] }
     - { role: ananicy-cpp, tags: ["ananicy-cpp"] }
     - { role: atuin, tags: ["shell", "atuin"] }
-    - { role: claude, tags: ["claude"] }
     - { role: direnv, tags: ["shell", "direnv"] }
     - { role: dual-function-keys, tags: ["dual-function-keys"] }
     - { role: fonts, tags: ["fonts"] }

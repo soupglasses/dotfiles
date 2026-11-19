@@ -1,6 +1,0 @@
-- name: Ensure claude dependencies are installed (RedHat)
-  ansible.builtin.dnf:
-    name:
-      - jq
-    state: present
-  become: true

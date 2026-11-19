@@ -1,7 +1,0 @@
----
-- name: Ensure claude dependencies are installed (Archlinux)
-  community.general.pacman:
-    name:
-      - jq
-    state: present
-  become: true
